@@ -1,0 +1,34 @@
+{
+  "name": "saj-assuntos-cnj",
+  "version": "1.0.0",
+  "description": "Backend para captura automática de assuntos do CNJ e inserção no SAJ Procuradorias",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "nodemon src/server.js",
+    "check": "node scripts/check-syntax.js",
+    "test": "node --test",
+    "verificar": "node scripts/setup-db.js",
+    "capturar": "node src/scripts/captura-manual.js"
+  },
+  "dependencies": {
+    "axios": "^1.7.9",
+    "cheerio": "^1.0.0",
+    "cors": "^2.8.5",
+    "cron": "^3.1.7",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "express-rate-limit": "^7.5.0",
+    "helmet": "^8.0.0",
+    "pg": "^8.13.3",
+    "pg-pool": "^3.7.1",
+    "winston": "^3.17.0",
+    "xml2js": "^0.6.2"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.9"
+  },
+  "engines": {
+    "node": ">=20.18.1"
+  }
+}
